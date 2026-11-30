@@ -6,7 +6,7 @@
 
     <ItemGroup>
       <PackageReference Include="FluentValidation" Version="12.1.0" />
-      <PackageReference Include="MediatR" Version="12.5.0" />
+      <PackageReference Include="MediatR" Version="15.0.0" />
       <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
     </ItemGroup>
 
